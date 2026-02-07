@@ -1,0 +1,762 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.5f1 (a1ec4b2f2d19) revision 10611787'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) Core' Language: 'zh' Physical Memory: 32602 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-20127" at "2026-02-07T06:04:15.6536436Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-02-07T06:04:15Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.5f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Users/20127/Desktop/Parallel-Setup/Unity/level1
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+53449
+-job-worker-count
+9
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/20127/Desktop/Parallel-Setup/Unity/level1
+C:/Users/20127/Desktop/Parallel-Setup/Unity/level1
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [163200]  Target information:
+
+Player connection [163200]  * "[IP] 192.168.86.105 [Port] 0 [Flags] 2 [Guid] 1987905161 [EditorId] 1987905161 [Version] 1048832 [Id] WindowsEditor(7,Rqzzz) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [163200] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [163200] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 9
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 2.12 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.5f1 (a1ec4b2f2d19)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.5f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/20127/Desktop/Parallel-Setup/Unity/level1/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4060 Ti (ID=0x2803)
+    Vendor:   NVIDIA
+    VRAM:     7949 MB
+    Driver:   32.0.15.8157
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56468
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.5f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.5f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001573 seconds.
+- Loaded All Assemblies, in  0.415 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.469 seconds
+Domain Reload Profiling: 882ms
+	BeginReloadAssembly (131ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (44ms)
+	LoadAllAssembliesAndSetupDomain (188ms)
+		LoadAssemblies (129ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (185ms)
+			TypeCache.Refresh (184ms)
+				TypeCache.ScanAssembly (171ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (470ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (422ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (49ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (80ms)
+			ProcessInitializeOnLoadAttributes (193ms)
+			ProcessInitializeOnLoadMethodAttributes (97ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              5ab1cf9e0858401fbce9500006be1f60
+  Correlation Id:          5cf6314daaf9deb30dc257a99482b377
+  External correlation Id: 7776853738149399887
+  Machine Id:              AXFJy0jfwpVz4im5XkSGCtH/5l8=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-20127" (connect: 0.00s, validation: 0.00s, handshake: 1.86s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-20127-notifications" at "2026-02-07T06:04:17.51633Z"
+[Licensing::Module] Licensing Background thread has ended after 1.86s
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 20067546326935-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.837 seconds
+Refreshing native plugins compatible for Editor in 0.54 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.677 seconds
+Domain Reload Profiling: 1511ms
+	BeginReloadAssembly (220ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (43ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (33ms)
+	LoadAllAssembliesAndSetupDomain (528ms)
+		LoadAssemblies (400ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (245ms)
+			TypeCache.Refresh (169ms)
+				TypeCache.ScanAssembly (154ms)
+			BuildScriptInfoCaches (64ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (678ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (499ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (120ms)
+			ProcessInitializeOnLoadAttributes (314ms)
+			ProcessInitializeOnLoadMethodAttributes (54ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 1.11 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6220 unused Assets / (5.3 MB). Loaded Objects now: 7018.
+Memory consumption went from 146.1 MB to 140.8 MB.
+Total: 14.405600 ms (FindLiveObjects: 1.518600 ms CreateObjectMapping: 1.336900 ms MarkObjects: 7.326000 ms  DeleteObjects: 4.222200 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 436160.393262 seconds.
+  path: Assets/InputSystem_Actions.inputactions
+  artifactKey: Guid(052faaac586de48259a63d0c4782560b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/InputSystem_Actions.inputactions using Guid(052faaac586de48259a63d0c4782560b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '01930f40487c8621e82f37946cdc2c76') in 0.0364325 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Readme.asset
+  artifactKey: Guid(8105016687592461f977c054a80ce2f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Readme.asset using Guid(8105016687592461f977c054a80ce2f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '50ea5ad2cda8720781b90d71f311d8d1') in 0.0038475 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.221203 seconds.
+  path: Assets/InputSystem_Actions.inputactions
+  artifactKey: Guid(052faaac586de48259a63d0c4782560b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/InputSystem_Actions.inputactions using Guid(052faaac586de48259a63d0c4782560b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '21820e3acc503e31dbc1abcef04811d8') in 0.2399714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.017500 seconds.
+  path: Assets/Settings/Mobile_Renderer.asset
+  artifactKey: Guid(65bc7dbf4170f435aa868c779acfb082) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Settings/Mobile_Renderer.asset using Guid(65bc7dbf4170f435aa868c779acfb082) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2470e90bda4a1a8f0757dd9f4803bd11') in 0.0521195 seconds
+Number of updated asset objects reloaded before import = 1Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/TutorialInfo/Layout.wlt
+  artifactKey: Guid(eabc9546105bf4accac1fd62a63e88e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TutorialInfo/Layout.wlt using Guid(eabc9546105bf4accac1fd62a63e88e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '61bcae569d6ef019cf546565903d9549') in 0.0150219 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/TutorialInfo/Scripts/Readme.cs
+  artifactKey: Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TutorialInfo/Scripts/Readme.cs using Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7be9d1f52c0138e2ac1ab091441faba7') in 0.0174743 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 42.856263 seconds.
+  path: Assets/Kn/Models
+  artifactKey: Guid(e7505e3408799df4face418c0e0812f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models using Guid(e7505e3408799df4face418c0e0812f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2402d52e553b9338fa2d78c081950755') in 0.0153146 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Kn/Models/OBJ format/debris-nut.mtl
+  artifactKey: Guid(44db39d21d4b0044d956fad1e8a822ad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/debris-nut.mtl using Guid(44db39d21d4b0044d956fad1e8a822ad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b4157a61a3ae0d59d8af04e4cd5fd578') in 0.0168337 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Kn/Models/GLB format/debris-drivetrain-axle.glb
+  artifactKey: Guid(25dc4d5ec9700194684ab68cb8198686) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/GLB format/debris-drivetrain-axle.glb using Guid(25dc4d5ec9700194684ab68cb8198686) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9ebc82ea9b2b4dda2a0ee91a572972e0') in 0.0142206 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Kn/Models/OBJ format/debris-plate-small-b.obj
+  artifactKey: Guid(b1bb63b8b93e88f4f883d5ae49e621fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/debris-plate-small-b.obj using Guid(b1bb63b8b93e88f4f883d5ae49e621fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c982241ceb8bd424a7d7192b0bd9ff7b') in 0.0604856 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Kn/Previews/police.png
+  artifactKey: Guid(e94274b9448f8814db27fa29e3d419bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/police.png using Guid(e94274b9448f8814db27fa29e3d419bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '503e1464c4d963e290cb3ef903a2e852') in 0.0392263 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Kn/Models/GLB format/wheel-tractor-front.glb
+  artifactKey: Guid(73b5e549c36c7f14cbb4e44f4f7a435b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/GLB format/wheel-tractor-front.glb using Guid(73b5e549c36c7f14cbb4e44f4f7a435b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '83f0f7c3bfa104f7ef164518b6a9a87c') in 0.014996 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Kn/Models/OBJ format/ambulance.obj
+  artifactKey: Guid(3711c01076826514aa53d090f1d089f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/ambulance.obj using Guid(3711c01076826514aa53d090f1d089f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c27970560dd02bbe164b5f98fa24fac1') in 0.0239118 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 41
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Kn/Models/OBJ format/taxi.mtl
+  artifactKey: Guid(f04356abeabe50840b3d2fcfbbb28e1c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/taxi.mtl using Guid(f04356abeabe50840b3d2fcfbbb28e1c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0f030f1ad992ed20bf41758000a20ecb') in 0.0131114 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Kn/Models/GLB format/suv-luxury.glb
+  artifactKey: Guid(462bfe491cb6dca47a46018b34277949) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/GLB format/suv-luxury.glb using Guid(462bfe491cb6dca47a46018b34277949) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '790d42e470b14196d8c5e462dff4beaa') in 0.0136516 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Kn/Models/GLB format/debris-drivetrain.glb
+  artifactKey: Guid(6ead2311b84001b41bac7605fe969045) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/GLB format/debris-drivetrain.glb using Guid(6ead2311b84001b41bac7605fe969045) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '844b8bbf162b9dd055625830e92f95c6') in 0.0112441 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Kn/Models/FBX format/Textures
+  artifactKey: Guid(b0914ae7076cbd64f8c4c8ba668838c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/FBX format/Textures using Guid(b0914ae7076cbd64f8c4c8ba668838c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a3c0b377f2d06506cb8bb7342b7f52ca') in 0.0105997 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Kn/Models/GLB format/garbage-truck.glb
+  artifactKey: Guid(5f59351d4f9505f4a9c93265f857ae46) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/GLB format/garbage-truck.glb using Guid(5f59351d4f9505f4a9c93265f857ae46) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cce6c4be5ea4b50c2504ad7c4db6f5e3') in 0.0129921 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Kn/Models/FBX format/wheel-default.fbx
+  artifactKey: Guid(0fa4c0e80b9d9fa43aa2baffa282bb7f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/FBX format/wheel-default.fbx using Guid(0fa4c0e80b9d9fa43aa2baffa282bb7f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cea6533ba5fef3bf7d36727ba08d9c89') in 0.0321097 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Kn/Models/OBJ format/wheel-truck.mtl
+  artifactKey: Guid(2d1029f64acb50b40a9bc2c2606d53dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/wheel-truck.mtl using Guid(2d1029f64acb50b40a9bc2c2606d53dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3ed3416761fda33cc3bc44950f973e00') in 0.0148399 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Kn/Models/OBJ format/debris-door-window.obj
+  artifactKey: Guid(3262c40f1c30ca940bdabaddf45a88bf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/debris-door-window.obj using Guid(3262c40f1c30ca940bdabaddf45a88bf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '04c7db5264f7dc43e72c92e90b46cba4') in 0.016754 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Kn/Previews/cone.png
+  artifactKey: Guid(684b632cd450bb642a665996644879f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/cone.png using Guid(684b632cd450bb642a665996644879f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1e71cb2d258413588673e3ab906113a8') in 0.0169091 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Kn/Previews/truck.png
+  artifactKey: Guid(f6611f62d9c67aa45b31207396552023) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/truck.png using Guid(f6611f62d9c67aa45b31207396552023) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8e968f3ef3724597a02f31e8a7a76682') in 0.0195362 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Kn/Models/FBX format/van.fbx
+  artifactKey: Guid(ba1c20b64a272f4458ca0997005076ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/FBX format/van.fbx using Guid(ba1c20b64a272f4458ca0997005076ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '219655c3966e44c0cdc3b3384427dbdf') in 0.0220432 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 31
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Kn/Models/FBX format/kart-oobi.fbx
+  artifactKey: Guid(14b4e5dc2c9ac694880cd0bb21f51494) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/FBX format/kart-oobi.fbx using Guid(14b4e5dc2c9ac694880cd0bb21f51494) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2db00fc09bc69ac7bf617cc5a8216638') in 0.0230791 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 34
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Kn/Previews/debris-tire.png
+  artifactKey: Guid(0ca5d14081778dc4aa73411c06979e40) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/debris-tire.png using Guid(0ca5d14081778dc4aa73411c06979e40) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9597ee712d367e1b29d99cb6d886a2b2') in 0.0162645 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Kn/Previews/wheel-dark.png
+  artifactKey: Guid(c67b91ffd3adcb148b21c0b65abec02a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/wheel-dark.png using Guid(c67b91ffd3adcb148b21c0b65abec02a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8e82910e02b92a4d2755817d41bb86ab') in 0.0172434 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Kn/Models/OBJ format/tractor-shovel.mtl
+  artifactKey: Guid(2575217ff2bb6c5478ef0cdd44077c90) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/tractor-shovel.mtl using Guid(2575217ff2bb6c5478ef0cdd44077c90) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c34c9193a85e46e82889ea36b4aef292') in 0.0143812 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Kn/Models/OBJ format/tractor-police.obj
+  artifactKey: Guid(d5be3ae431c21e74baf52e5fd8a88b68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/tractor-police.obj using Guid(d5be3ae431c21e74baf52e5fd8a88b68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a4f6f9e929e6252a7e8fa90a055fa12d') in 0.0208533 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 36
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Kn/Previews/race.png
+  artifactKey: Guid(46a826b32c5f94649870f852ed84840d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/race.png using Guid(46a826b32c5f94649870f852ed84840d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e9e90fa4067a1588d6ec187c2d8e0758') in 0.0166576 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Kn/Models/OBJ format/debris-bolt.obj
+  artifactKey: Guid(0fa0cc0b9111c504ca5d1eb2e145af93) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/debris-bolt.obj using Guid(0fa0cc0b9111c504ca5d1eb2e145af93) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '240366405059eda9e183bda43bf47a64') in 0.0183711 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Kn/Models/FBX format/debris-spoiler-a.fbx
+  artifactKey: Guid(93970aeb14d6b51428cc6f57d218ccef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/FBX format/debris-spoiler-a.fbx using Guid(93970aeb14d6b51428cc6f57d218ccef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '248360e870658ae304148a5ec80e7ad0') in 0.0186685 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Kn/Previews/wheel-default.png
+  artifactKey: Guid(08afc4cb638c7d9429648c0cfc066a97) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/wheel-default.png using Guid(08afc4cb638c7d9429648c0cfc066a97) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a7ff9694f8b7baa0da4126dd01bf4f21') in 0.019526 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Kn/Models/FBX format/suv.fbx
+  artifactKey: Guid(97568c94ca6f44041831e9fc179a0ef1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/FBX format/suv.fbx using Guid(97568c94ca6f44041831e9fc179a0ef1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '595d1f0088bb16646c3c7798e8b6fe07') in 0.0182598 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 36
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Kn/Models/OBJ format/debris-door.mtl
+  artifactKey: Guid(88246405e0534d748bb27174c09d0122) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/debris-door.mtl using Guid(88246405e0534d748bb27174c09d0122) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5c0b3e4915665a2d76ea3772a7b6dcf7') in 0.0101175 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Kn/Previews/sedan.png
+  artifactKey: Guid(716a0915df9f8fb4698f8b192ede8032) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/sedan.png using Guid(716a0915df9f8fb4698f8b192ede8032) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ae03dabcdb49abab0f4ca8c418fe9a80') in 0.017383 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Kn/Models/OBJ format/kart-oodi.mtl
+  artifactKey: Guid(a61fd8c7015b71949939ac25cf6c2076) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/kart-oodi.mtl using Guid(a61fd8c7015b71949939ac25cf6c2076) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a788dcee9228776f7e1110b91537446a') in 0.0113795 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Kn/Models/GLB format/race-future.glb
+  artifactKey: Guid(77d1250f89147954eba90c6eda55f6dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/GLB format/race-future.glb using Guid(77d1250f89147954eba90c6eda55f6dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd7d176b5013217b423a0e2ff8ab72597') in 0.0137447 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Kn/Models/GLB format/wheel-default.glb
+  artifactKey: Guid(f201f0bdea31355438fe4ad1b6b56efa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/GLB format/wheel-default.glb using Guid(f201f0bdea31355438fe4ad1b6b56efa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '98d40daf0f3594b79d53299f48ae7a7f') in 0.0130822 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Kn/Models/OBJ format/wheel-tractor-dark-back.obj
+  artifactKey: Guid(245fd98266aa5d54fb35841998108cf5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/wheel-tractor-dark-back.obj using Guid(245fd98266aa5d54fb35841998108cf5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a23e452b55b2d8e87d670f07ec4f2c45') in 0.0149232 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Kn/Previews/tractor-shovel.png
+  artifactKey: Guid(689b3052dcab56e4685efb51f72b30e4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/tractor-shovel.png using Guid(689b3052dcab56e4685efb51f72b30e4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5e58fa19f83b90c6b986f993cc3615a3') in 0.0153073 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Kn/Models/GLB format/ambulance.glb
+  artifactKey: Guid(df61be5833598ac44bea93115c34c47a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/GLB format/ambulance.glb using Guid(df61be5833598ac44bea93115c34c47a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '408b85217650d07d6a47643aea5cab3b') in 0.014142 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Kn/Models/GLB format/hatchback-sports.glb
+  artifactKey: Guid(e1e9afd736e9ab94e993d9b5d4e639f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/GLB format/hatchback-sports.glb using Guid(e1e9afd736e9ab94e993d9b5d4e639f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd26933b1f35d51a7382cdda77dea1b6b') in 0.0115067 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Kn/Models/GLB format/debris-plate-b.glb
+  artifactKey: Guid(253598dab4a68ce46b1a5d726e4571aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/GLB format/debris-plate-b.glb using Guid(253598dab4a68ce46b1a5d726e4571aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '74d17a6d1532ecb9c7541c6bbe3e50af') in 0.0130296 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Kn/Models/OBJ format/wheel-dark.mtl
+  artifactKey: Guid(bbda8f6991351e247a8a443d4808c716) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/wheel-dark.mtl using Guid(bbda8f6991351e247a8a443d4808c716) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dc5bdce11bdb476bf4cb191380ed0427') in 0.0137485 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Kn/Previews/suv.png
+  artifactKey: Guid(6326cd18dfe5a6343bede140e259711c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/suv.png using Guid(6326cd18dfe5a6343bede140e259711c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'be72e24f582b549de7ec6ec935b353f2') in 0.0160095 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Kn/Previews/firetruck.png
+  artifactKey: Guid(9ebd629794d1529468934492c6c3fd38) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/firetruck.png using Guid(9ebd629794d1529468934492c6c3fd38) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '34b0c70ad6c57f122265c2f56476c76d') in 0.0152114 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Kn/Models/FBX format/wheel-tractor-back.fbx
+  artifactKey: Guid(8a4d4bdd75abcd94b8f0c758eed8813d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/FBX format/wheel-tractor-back.fbx using Guid(8a4d4bdd75abcd94b8f0c758eed8813d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a8fb09597d2092fb5a469e4346ca5ec3') in 0.0156537 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Kn/Models/OBJ format/wheel-tractor-front.obj
+  artifactKey: Guid(b80e455289d41304c99caddc0c2f7982) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/wheel-tractor-front.obj using Guid(b80e455289d41304c99caddc0c2f7982) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cfb9a70843a1677beb907420d018390d') in 0.0163015 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Kn/Models/OBJ format/sedan.obj
+  artifactKey: Guid(ed41d1d6b5d1f0c46a1ceec7adfd35e2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/sedan.obj using Guid(ed41d1d6b5d1f0c46a1ceec7adfd35e2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '294bb123033030b5bb0181e060375d88') in 0.016827 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 31
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Kn/Previews/debris-nut.png
+  artifactKey: Guid(d63cc95378c870045bc0c04f3cb79f0d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/debris-nut.png using Guid(d63cc95378c870045bc0c04f3cb79f0d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '215b2eb64073b8b05158712e50c746b5') in 0.0158991 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Kn/Previews/race-future.png
+  artifactKey: Guid(28b05450a2889f34ab8418e57191436b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/race-future.png using Guid(28b05450a2889f34ab8418e57191436b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '494b11e4865d2db5367979532b2543bb') in 0.0142641 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Kn/Previews/debris-plate-small-b.png
+  artifactKey: Guid(5cb2ffb1259d4a2408d8cec847653ad8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Previews/debris-plate-small-b.png using Guid(5cb2ffb1259d4a2408d8cec847653ad8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b122ddcc98b0bbc730856b3a8f31bfce') in 0.0136791 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Kn/Models/OBJ format/cone.mtl
+  artifactKey: Guid(808e1a2c6e2b575459fd7ac6a68128a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/cone.mtl using Guid(808e1a2c6e2b575459fd7ac6a68128a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dab7766425bbf871a44ce8f98dbd18ec') in 0.0124578 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Kn/Models/GLB format/debris-bolt.glb
+  artifactKey: Guid(5bacf827b390a0a4193a117fd58bebe5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/GLB format/debris-bolt.glb using Guid(5bacf827b390a0a4193a117fd58bebe5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b9066ee9c8097cd5d64b13ee3e29c1e1') in 0.0121615 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Kn/Models/OBJ format/debris-spoiler-a.mtl
+  artifactKey: Guid(8e0a76508791248458a326bbb6389d4a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/debris-spoiler-a.mtl using Guid(8e0a76508791248458a326bbb6389d4a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1656b2dcfbcdc6b91e29d98dd70c9020') in 0.012932 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Kn/Models/OBJ format/kart-oopi.mtl
+  artifactKey: Guid(d3e12d5769217e7458b862802b08db2b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/OBJ format/kart-oopi.mtl using Guid(d3e12d5769217e7458b862802b08db2b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e3425ff97447c31f4d3ff55d8dd7c79d') in 0.0136948 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Kn/Models/FBX format/tractor.fbx
+  artifactKey: Guid(420d4cf2a1b5d3d48a301f63e881e4eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/FBX format/tractor.fbx using Guid(420d4cf2a1b5d3d48a301f63e881e4eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7767230b8cc1227d82befa46867961bd') in 0.0185914 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 31
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Kn/Models/GLB format/debris-spoiler-a.glb
+  artifactKey: Guid(081babea8e4898b46ab820b8210940da) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Kn/Models/GLB format/debris-spoiler-a.glb using Guid(081babea8e4898b46ab820b8210940da) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cb11656a1fddde5d2904ab3e4b82d066') in 0.0149933 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.767285 seconds.
+  path: Assets/Kn/Models/FBX format/cone.fbx
+  artifactKey: Guid(d2ff6d89fc71ab945990a75e87d4c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Kn/Models/FBX format/cone.fbx using Guid(d2ff6d89fc71ab945990a75e87d4c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cd4da3516a5cd9e6cd84d64cdc91262a') in 4.1964445 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Kn/Models/FBX format/garbage-truck.fbx
+  artifactKey: Guid(0495693588d0d2d49829d9b7d967ee5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Kn/Models/FBX format/garbage-truck.fbx using Guid(0495693588d0d2d49829d9b7d967ee5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c6194967a0f1de445d1a69c978f57459') in 0.1944609 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 41
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Kn/Models/FBX format/debris-door.fbx
+  artifactKey: Guid(f1a2483cebf8e124498544cfc90b3557) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Kn/Models/FBX format/debris-door.fbx using Guid(f1a2483cebf8e124498544cfc90b3557) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f409639f685f18f1c3509b4a9996fbe4') in 0.1010451 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Kn/Models/FBX format/kart-oopi.fbx
+  artifactKey: Guid(dffa9967c07faa041b36f1042d60e50a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Kn/Models/FBX format/kart-oopi.fbx using Guid(dffa9967c07faa041b36f1042d60e50a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a29887cd1b1cb636c0e6d87816d27fba') in 0.1388692 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 34
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Kn/Models/FBX format/tractor-shovel.fbx
+  artifactKey: Guid(e55cd8522db2dda49be50dc16307cec0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Kn/Models/FBX format/tractor-shovel.fbx using Guid(e55cd8522db2dda49be50dc16307cec0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '05de9c68f088b37fc8590d6cbaaf40f5') in 0.1102899 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 36
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Kn/Models/FBX format/tractor.fbx
+  artifactKey: Guid(420d4cf2a1b5d3d48a301f63e881e4eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Kn/Models/FBX format/tractor.fbx using Guid(420d4cf2a1b5d3d48a301f63e881e4eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ae7cf992cff541255f7834a13fb0589b') in 0.1562492 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 31
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Kn/Models/FBX format/sedan.fbx
+  artifactKey: Guid(9ff7dcb20d978a74da5c725f24f6e40b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Kn/Models/FBX format/sedan.fbx using Guid(9ff7dcb20d978a74da5c725f24f6e40b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9bda378d7abc244bb7b3b2f15ebb918e') in 0.0593484 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 31
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Kn/Models/FBX format/wheel-racing.fbx
+  artifactKey: Guid(d01162f5e5007bc42ae6df776c638ec3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Kn/Models/FBX format/wheel-racing.fbx using Guid(d01162f5e5007bc42ae6df776c638ec3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1b2b5ff11587554536af36834ba8b762') in 0.0243184 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Kn/Models/FBX format/taxi.fbx
+  artifactKey: Guid(0d6d6ae7fff3924498d8b16e372aa276) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Kn/Models/FBX format/taxi.fbx using Guid(0d6d6ae7fff3924498d8b16e372aa276) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6528ff2add97f7e875d27f8129d33263') in 0.1356921 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 31
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
